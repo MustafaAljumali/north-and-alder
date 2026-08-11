@@ -1,0 +1,6 @@
+{
+  "name": "North & Alder",
+  "description": "Premium Home Renovation, Outdoor Living & Property Improvements showcase website with interactive quote calculator, consultation booking, before/after showcase, and local service area architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

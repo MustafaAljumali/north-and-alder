@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-warm-bg: #F5F3EE;
+    --color-surface: #FFFFFF;
+    --color-primary-dark: #151A18;
+    --color-forest-green: #29483A;
+    --color-deep-green: #18352A;
+    --color-warm-bronze: #C49A68;
+    --color-soft-sand: #E4D7C5;
+    --color-muted-text: #667069;
+    --color-soft-border: #DEDCD5;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Manrope', sans-serif;
+    color: #151A18;
+    background-color: #F5F3EE;
+  }
+}
+
+.font-serif {
+  font-family: 'Instrument Serif', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F3EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #C49A68;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #18352A;
+}
+
+/* Glass & Border Utilities */
+.glass-header {
+  background-color: rgba(245, 243, 238, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-header-scrolled {
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 4px 20px -2px rgba(21, 26, 24, 0.05);
+}
+
+/* Easing and transitions */
+.transition-editorial {
+  transition-property: all;
+  transition-duration: 500ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Focus outline */
+:focus-visible {
+  outline: 2px solid #29483A;
+  outline-offset: 2px;
+}

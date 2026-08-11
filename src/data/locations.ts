@@ -1,0 +1,102 @@
+import { LocationArea } from '../types';
+
+export const locationsData: LocationArea[] = [
+  {
+    id: 'austin-tx',
+    slug: 'austin-tx',
+    cityName: 'Austin',
+    stateOrProvince: 'Texas',
+    country: 'USA',
+    tagline: 'Modern Architectural Hill Country Renovations & Outdoor Living',
+    heroImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80',
+    description: 'Serving Austin’s premier neighborhoods from Westlake Hills to Tarrytown and Barton Creek. We craft year-round outdoor kitchens, limestone swimming pool pavilions, open chef kitchens, and contemporary architectural facade transformations.',
+    popularProjectsInArea: ['Outdoor Living Pavilions', 'Kitchen Expansions', 'Hill Country Stone Terraces', 'Zero-Edge Pool Patios'],
+    localArchitecturalStyle: 'Contemporary Texas Hill Country with warm limestone, cedar timber accents, and glass wall transitions.',
+    neighborhoodsServed: ['Westlake Hills', 'Tarrytown', 'Barton Creek', 'Pemberton Heights', 'Rollingwood', 'Spanish Oaks', 'Dripping Springs', 'Lakeway'],
+    officeOrContactNote: 'Austin Design Studio: 750 North Alder Blvd, Suite 400. In-home consultations available across Travis & Williamson counties.'
+  },
+  {
+    id: 'toronto-on',
+    slug: 'toronto-on',
+    cityName: 'Toronto',
+    stateOrProvince: 'Ontario',
+    country: 'Canada',
+    tagline: 'Heritage Restorations, Luxury Ensuites & Open-Concept Millwork',
+    heroImage: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1600&q=80',
+    description: 'Transforming classic Toronto homes in Rosedale, Forest Hill, The Annex, and Lawrence Park. Expert structural steel wall removals, custom cabinetry, heated bathroom sanctuaries, and winterized outdoor living spaces.',
+    popularProjectsInArea: ['Victorian Heritage Kitchens', 'Master Ensuite Spas', 'Basement Apartment Conversions', 'Cedar Backyards'],
+    localArchitecturalStyle: 'Traditional Red-Brick Victorian & Tudor meets refined minimalist European interior millwork.',
+    neighborhoodsServed: ['Rosedale', 'Forest Hill', 'The Annex', 'Lawrence Park', 'Leaside', 'High Park', 'Oakville', 'Yorkville'],
+    officeOrContactNote: 'Toronto Office: 120 Alderwood Way, Suite 210. Full municipal heritage permitting and architectural sign-off handled.'
+  },
+  {
+    id: 'vancouver-bc',
+    slug: 'vancouver-bc',
+    cityName: 'Vancouver',
+    stateOrProvince: 'British Columbia',
+    country: 'Canada',
+    tagline: 'West Coast Contemporary Decking, Timber Frame & Oceanfront Renovations',
+    heroImage: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1600&q=80',
+    description: 'Designing high-performance residential structures that embrace Pacific Northwest natural beauty. Heavy timber Douglas fir construction, glass railing decks, rain-shielded patios, and spa bathroom retreats.',
+    popularProjectsInArea: ['Cliffside Composite Decks', 'Timber Frame Pavilions', 'Rain-Shielded Patios', 'Modern Ensuites'],
+    localArchitecturalStyle: 'West Coast Modernist featuring exposed Douglas fir beams, cedar siding, large glass panels, and natural slate.',
+    neighborhoodsServed: ['West Vancouver', 'North Vancouver', 'Kitsilano', 'Shaughnessy', 'Point Grey', 'Coal Harbour', 'Whistler', 'Richmond'],
+    officeOrContactNote: 'Vancouver Regional Team: On-site coastal engineering evaluations and BC building code compliance.'
+  },
+  {
+    id: 'calgary-ab',
+    slug: 'calgary-ab',
+    cityName: 'Calgary',
+    stateOrProvince: 'Alberta',
+    country: 'Canada',
+    tagline: 'Winter-Proof Luxury: Radiant Bathrooms, Basements & Exterior Siding',
+    heroImage: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=80',
+    description: 'Custom renovations engineered for Calgary climate extremes. In-floor radiant heating, insulated subterranean theater rooms, James Hardie hail-resistant siding, and covered patio fire lounges.',
+    popularProjectsInArea: ['Radiant Heated Bath Spas', 'Finished Basement Theaters', 'James Hardie Siding', 'Covered Patio Fireplaces'],
+    localArchitecturalStyle: 'Prairies Estate & Mountain Craftsman featuring heavy stone veneer bases, cedar shake accents, and deep overhangs.',
+    neighborhoodsServed: ['Elbow Valley', 'Mount Royal', 'Roxboro', 'Bel-Aire', 'Springbank', 'Aspen Woods', 'Britannia', 'Pumphill'],
+    officeOrContactNote: 'Calgary Service Team: In-home consultation visits across Calgary Metro and Rocky View County.'
+  },
+  {
+    id: 'round-rock-tx',
+    slug: 'round-rock-tx',
+    cityName: 'Round Rock',
+    stateOrProvince: 'Texas',
+    country: 'USA',
+    tagline: 'Family Kitchen Upgrades, Covered Patios & Pool Houses',
+    heroImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80',
+    description: 'Upgrading established Round Rock residences with expanded chef kitchens, covered backyard patios, low-maintenance composite decking, and master suite bathroom overhauls.',
+    popularProjectsInArea: ['Kitchen Island Remodels', 'Covered Patio Additions', 'Pool House Cabanas', 'Master Bath Spas'],
+    localArchitecturalStyle: 'Modern Texas Suburban with limestone masonry, cedar pergolas, and warm neutral stone worktops.',
+    neighborhoodsServed: ['Teravista', 'Forest Creek', 'Behrens Ranch', 'Mayfield Ranch', 'Vista Oaks', 'Walsh Ranch'],
+    officeOrContactNote: 'Williamson County Regional Branch: On-site design consultations and fixed-price estimates.'
+  },
+  {
+    id: 'cedar-park-tx',
+    slug: 'cedar-park-tx',
+    cityName: 'Cedar Park',
+    stateOrProvince: 'Texas',
+    country: 'USA',
+    tagline: 'Outdoor Kitchens, Custom Basements & Landscape Architecture',
+    heroImage: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80',
+    description: 'Providing comprehensive property transformations in Cedar Park. From outdoor grill islands and composite decks to subterranean media rooms and native Texas landscaping.',
+    popularProjectsInArea: ['Outdoor Chef Kitchens', 'Finished Media Basements', 'Native Xeriscaping', 'Trex Composite Decks'],
+    localArchitecturalStyle: 'Contemporary Suburban Ranch with Texas stone, dark timber accents, and outdoor living focus.',
+    neighborhoodsServed: ['Twin Creeks', 'Ranch at Brushy Creek', 'Buttercup Creek', 'Breakaway Park', 'Crystal Falls'],
+    officeOrContactNote: 'Cedar Park Design Reps: Free initial site evaluation and 3D architectural project modeling.'
+  },
+  {
+    id: 'georgetown-tx',
+    slug: 'georgetown-tx',
+    cityName: 'Georgetown',
+    stateOrProvince: 'Texas',
+    country: 'USA',
+    tagline: 'Modern Farmhouse Facades, Kitchen Transformations & Custom Patios',
+    heroImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=80',
+    description: 'Bringing architectural polish to historic and suburban Georgetown properties. Fiber cement exterior siding, timber porticos, gourmet kitchen remodels, and custom stone fire tables.',
+    popularProjectsInArea: ['Modern Farmhouse Facades', 'James Hardie Siding', 'Gourmet Kitchens', 'Stone Fire Pits'],
+    localArchitecturalStyle: 'Historic Texas Craftsman & Modern Farmhouse with board-and-batten siding and cedar timber gables.',
+    neighborhoodsServed: ['Cimarron Hills', 'Berry Creek', 'Serenada', 'Sun City Estates', 'Georgetown Historic District'],
+    officeOrContactNote: 'Georgetown Design Consultants: In-home appointments available 6 days a week.'
+  }
+];
